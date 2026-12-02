@@ -3,7 +3,7 @@ import ConsentManager from "./consent-manager";
 import "./globals.css";
 
 const title = "Medyna";
-const description = "Grupo privado dedicado a desarrollar empresas, conocimiento y proyectos con criterio independiente y horizonte de largo plazo.";
+const description = "Grupo mexicano de tecnología e investigación: inteligencia artificial, sistemas geoespaciales, neurocognición y estrategia con horizonte de largo plazo.";
 
 export async function generateMetadata(): Promise<Metadata> {
   const image = "https://xmedyna.com/medyna-hero-monochrome.webp";

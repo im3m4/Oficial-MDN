@@ -25,12 +25,12 @@ export default function Home() {
       </section>
 
       <section className="gavvel-feature" aria-labelledby="gavvel-feature-title">
-        <div><p className="section-label">Proyecto destacado / MEDYNA</p><h2 id="gavvel-feature-title">AZTRA</h2><p className="gavvel-feature-description">Investigación y orientación estratégica para objetivos de expansión y nuevos proyectos.</p></div>
-        <div className="gavvel-feature-aside"><p>Un objetivo definido.<br />Las preguntas que importan.<br />Una ruta por construir.</p><Link className="gavvel-text-link" href="/aztra">Conocer AZTRA <span aria-hidden="true">↗</span></Link><small className="gavvel-status">Convocatoria inicial abierta · Servicio en preparación.</small></div>
+        <div><p className="section-label">Proyecto destacado / MEDYNA</p><h2 id="gavvel-feature-title">ARCANYA</h2><p className="gavvel-feature-description">Plataforma multimodelo de inteligencia artificial para conversar, construir y coordinar trabajo digital.</p></div>
+        <div className="gavvel-feature-aside"><p>Múltiples modelos.<br />Un solo espacio.<br />Trabajo que avanza.</p><Link className="gavvel-text-link" href="https://arcanya.vercel.app">Abrir Arcanya <span aria-hidden="true">↗</span></Link><small className="gavvel-status">Producto activo · Evolución continua.</small></div>
       </section>
 
       <section className="home-directions" aria-label="Explorar MEDYNA">
-        <a href="/proyectos"><span>01 / Proyectos</span><h2>Lo que toma forma.</h2><p>Iniciativas, investigación y oportunidades.</p><strong>Explorar <span aria-hidden="true">↗</span></strong></a>
+        <a href="/proyectos"><span>01 / Proyectos</span><h2>Lo que toma forma.</h2><p>IA, inteligencia geoespacial, neurocognición y estrategia.</p><strong>Explorar <span aria-hidden="true">↗</span></strong></a>
         <a href="/archivo"><span>02 / Archivo</span><h2>El registro de MEDYNA.</h2><p>Boletín, historias y encuentros.</p><strong>Leer <span aria-hidden="true">↗</span></strong></a>
         <a href="/contact"><span>03 / Contacto</span><h2>Un canal directo.</h2><p>Presenta tu propuesta y conserva un folio de recepción.</p><strong>Escribir <span aria-hidden="true">↗</span></strong></a>
       </section>
@@ -52,7 +52,7 @@ export default function Home() {
             <a href="/medyna">Qué es MEDYNA</a>
             <a href="/medyna#organizacion">Organización</a>
             <a href="/proyectos">Proyectos</a>
-            <a href="/aztra">AZTRA</a>
+            <a href="https://arcanya.vercel.app">Arcanya</a>
             <a href="/state">state</a>
             <a href="/archivo">Archivo</a>
           </nav>

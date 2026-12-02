@@ -1,7 +1,7 @@
 import PublicInformation, { informationMetadata } from "../public-information";
-export const metadata = informationMetadata("Preguntas frecuentes sobre MEDYNA y AZTRA", "Qué es MEDYNA, quién es Emanuel Medina, qué es AZTRA y cómo presentar una propuesta o contactar con el grupo.", "/preguntas-frecuentes");
+export const metadata = informationMetadata("Preguntas frecuentes sobre MEDYNA y su ecosistema", "Qué es MEDYNA, quién es Emanuel Medina, cuáles son sus proyectos y cómo contactar con el grupo.", "/preguntas-frecuentes");
 const questions = [
- { question: "¿Qué es MEDYNA?", answer: <>MEDYNA es un grupo privado dedicado al desarrollo de empresas, conocimiento y proyectos con criterio independiente y horizonte de largo plazo. Consulta la <a href="/medyna">presentación del grupo</a>.</> },
+ { question: "¿Qué es MEDYNA?", answer: <>MEDYNA es un grupo mexicano de tecnología e investigación que articula Arcanya, MORZ, EIDRA, AZTRA y state con horizonte de largo plazo. Consulta la <a href="/medyna">presentación del grupo</a>.</> },
  { question: "¿Quién es Emanuel Medina?", answer: <>Emanuel Medina es CEO de MEDYNA. Puedes conocer su presentación en la <a href="/medina">página personal de Emanuel Medina</a>.</> },
  { question: "¿Qué es AZTRA?", answer: <>AZTRA es una iniciativa de MEDYNA de investigación y orientación estratégica para objetivos de expansión empresarial, nuevos proyectos y colaboraciones. Su <a href="/aztra">convocatoria inicial</a> está abierta y el servicio se encuentra en preparación.</> },
  { question: "¿GAVVEL y AZTRA son el mismo proyecto?", answer: <>Sí. AZTRA es el nombre actual de la iniciativa anteriormente presentada como GAVVEL. La dirección anterior sigue disponible para conservar los enlaces compartidos; la página principal del proyecto es <a href="/aztra">xmedyna.com/aztra</a>.</> },
